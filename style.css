@@ -1,0 +1,168 @@
+.navbar { z-index: 1050; }
+
+.navbar.transparent {
+  background: transparent !important;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.navbar.scrolled {
+  background-color: #000 !important;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+body, html {
+    padding: 0;
+    margin: 0;
+}
+
+body,
+html {
+    font-family: "Alan Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    background-color: #0a0908;
+}
+
+.navbar {
+    background-color: #000 !important;
+}
+
+.navbar.transparent {
+  background: transparent !important;
+  transition: background 0.3s ease;
+}
+
+.btn-learn {
+    background-color: #ff2b56;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-learn:hover {
+    background-color: #e60050;
+    color: white;
+}
+
+.nav-link {
+    color: #ddd !important;
+}
+
+.nav-link:hover {
+    color: white !important;
+}
+
+.container {
+    color: white;
+}
+
+.container-fluid {
+    color: white;
+}
+
+.countdown-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 0, 64, 0.1);
+  border: 1px solid #ff2b56;
+  color: white;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.countdown-badge .dot {
+  width: 10px;
+  height: 10px;
+  background: #ff2b56;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.countdown-badge .icon {
+  margin-left: auto;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.subtext {
+    color: #ff2b56;
+}
+
+.card-custom {
+  background: #111827;
+  border-radius: 15px;
+  color: white;
+  padding: 20px;
+}
+
+.card-option {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+.card-option:hover {
+  background: #2d3748;
+  cursor: pointer;
+}
+.card-option.red {
+  background: #ff2b56;
+}
+
+.label-badge {
+  background: #6d28d9;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 8px;
+  margin-left: 5px;
+}
+
+.content {
+    font-weight: bold;
+}
+
+.testimonial img {
+  border: 2px solid #222;
+}
+.testimonial small {
+  font-size: 14px;
+}
+
+.testi-badge {
+  gap: 8px;
+  background: grey;
+  border: 1px solid blue;
+  color: white;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+
+.fitur {
+  background: #000;
+}
+
+.fitur-card {
+  background: #1e293b;
+  border-radius: 12px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fitur-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.text-light-emphasis {
+  color: #d1d5db;
+}
